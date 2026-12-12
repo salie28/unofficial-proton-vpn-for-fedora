@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.2
+
+Checked against Proton VPN 4.20.0 with `proton-vpn-api-core` 6.2.0 (Fedora 44,
+December 2026). No changes to the app were needed. Proton's new hover-to-connect
+button on country rows works in the sidebar as is.
+
 ## v1.0.1
 
 Checked against Proton VPN 4.18.8 (Fedora 44, November 2026). No changes to

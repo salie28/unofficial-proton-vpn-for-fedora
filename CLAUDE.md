@@ -123,6 +123,11 @@ children into three columns, so `load()`, `display()`, `status_update()` and
   `main.css` (600), `_dark_palette.css` (601). Both stay under our 800.
   `tools/render.py` always renders the flag-on set, so if the real app ever
   looks different from a render, check which set it loaded.
+- **4.20 country rows are a `HoverStack`** (a `Gtk.Stack` with a 70 ms
+  crossfade to a "Connect" button on hover/focus). A render can catch a row
+  mid-fade, showing a faint "Connect" over the row's icons; it does not repeat
+  between runs and every stack reports `leave_child` with no transition
+  running. A harness artifact, not a stuck hover.
 - **Running the tests appends to Proton's `~/.cache/Proton/VPN/logs/vpn-app.log`**
   (their logging config is set up on import). The deliberate failures in the
   error-path tests show up there as ERROR lines. When reading the log for real
